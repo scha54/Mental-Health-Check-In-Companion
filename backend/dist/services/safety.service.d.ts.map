@@ -1,0 +1,1 @@
+{"version":3,"file":"safety.service.d.ts","sourceRoot":"","sources":["../../src/services/safety.service.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAE,YAAY,EAAE,MAAM,mBAAmB,CAAC;AAEtD;;;GAGG;AACH,qBAAa,aAAa;IACxB,OAAO,CAAC,MAAM,CAAC,QAAQ,CAAC,eAAe,CAYrC;IAEF;;;OAGG;IACH,MAAM,CAAC,KAAK,CAAC,IAAI,EAAE,MAAM,GAAG,YAAY;CAqBzC;AAED,eAAe,aAAa,CAAC"}
